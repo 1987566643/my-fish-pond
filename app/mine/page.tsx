@@ -1,6 +1,6 @@
-import { getSession } from '@/lib/auth';
+import { getSession } from '../../../lib/auth';
 import { redirect } from 'next/navigation';
-import { sql } from '@/lib/db';
+import { sql } from '../../../lib/db';
 
 export default async function MinePage(){
   const session = await getSession();
