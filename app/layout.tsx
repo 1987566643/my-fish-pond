@@ -1,6 +1,6 @@
 import './globals.css';
 import Link from 'next/link';
-import { getSession, clearSession } from '@/lib/auth';
+import { getSession, clearSession } from '../lib/auth';
 import { redirect } from 'next/navigation';
 
 export const metadata = { title: 'Fish Pond', description: '多人画鱼 & 钓鱼' };
