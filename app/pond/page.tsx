@@ -1,6 +1,6 @@
-import { getSession } from '@/lib/auth';
+import { getSession } from '../../lib/auth';
 import { redirect } from 'next/navigation';
-import PondClient from '@/components/PondClient';
+import PondClient from '../../components/PondClient';
 
 export default async function PondPage(){
   const session = await getSession();
